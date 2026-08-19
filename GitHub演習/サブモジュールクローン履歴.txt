@@ -1,0 +1,26 @@
+Z:\実習\git\my-first-repo>git clone --recurse-submodules https://github.com/jmorimoto18/practice-repo
+Cloning into 'practice-repo'...
+remote: Enumerating objects: 16, done.
+remote: Counting objects: 100% (16/16), done.
+remote: Compressing objects: 100% (9/9), done.
+remote: Total 16 (delta 2), reused 10 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (16/16), done.
+Resolving deltas: 100% (2/2), done.
+Submodule 'libs/git-exercises' (https://github.com/hip-systrain/git-exercises.git) registered for path 'libs/git-exercises'
+Cloning into '//hst-saba/train_submit/j_morimoto/実習/git/my-first-repo/practice-repo/libs/git-exercises'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+Submodule path 'libs/git-exercises': checked out 'd6a4f2a78146c5f1febe17a3ae515a951b299bb3'
+
+
+
+
+
+Z:\実習\git\my-first-repo\practice-repo\libs\git-exercises>git log
+commit d6a4f2a78146c5f1febe17a3ae515a951b299bb3 (HEAD, origin/main, origin/HEAD, main)
+Author: 【HIP】システム技術研修 <hipsystrain@gmail.com>
+Date:   Thu Mar 26 11:55:41 2026 +0900
+
+    Initial commit

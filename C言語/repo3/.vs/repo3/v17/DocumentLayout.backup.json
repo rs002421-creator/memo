@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF0DD7A-803A-4A72-959F-028B0E885CC3}|repo3\\repo3.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3EF0DD7A-803A-4A72-959F-028B0E885CC3}|repo3\\repo3.vcxproj|solutionrelative:repo3\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EF0DD7A-803A-4A72-959F-028B0E885CC3}|repo3\\repo3.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3EF0DD7A-803A-4A72-959F-028B0E885CC3}|repo3\\repo3.vcxproj|solutionrelative:repo3\\common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "common.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\common.h",
+              "RelativeDocumentMoniker": "repo3\\common.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\common.h",
+              "RelativeToolTip": "repo3\\common.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-08-18T07:33:23.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\main.c",
+              "RelativeDocumentMoniker": "repo3\\main.c",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo3\\repo3\\main.c",
+              "RelativeToolTip": "repo3\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-08-18T07:23:47.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

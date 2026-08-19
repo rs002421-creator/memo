@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\input.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\common.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\output.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\product_manager.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\product_manager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\error.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\output.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB9E7377-7247-412F-913E-221EFD632242}|repo2\\repo2.vcxproj|solutionrelative:repo2\\input.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\main.c",
+              "RelativeDocumentMoniker": "repo2\\main.c",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\main.c",
+              "RelativeToolTip": "repo2\\main.c",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-07-22T06:57:43.629Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "input.c",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.c",
+              "RelativeDocumentMoniker": "repo2\\input.c",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.c",
+              "RelativeToolTip": "repo2\\input.c",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAKQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-07-22T07:01:26.68Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "output.c",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.c",
+              "RelativeDocumentMoniker": "repo2\\output.c",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.c",
+              "RelativeToolTip": "repo2\\output.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-07-22T06:57:42.895Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "product_manager.c",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.c",
+              "RelativeDocumentMoniker": "repo2\\product_manager.c",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.c",
+              "RelativeToolTip": "repo2\\product_manager.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-07-22T06:59:16.948Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "common.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\common.h",
+              "RelativeDocumentMoniker": "repo2\\common.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\common.h",
+              "RelativeToolTip": "repo2\\common.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-22T07:09:05.19Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "input.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.h",
+              "RelativeDocumentMoniker": "repo2\\input.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\input.h",
+              "RelativeToolTip": "repo2\\input.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-24T05:00:30.266Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "output.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.h",
+              "RelativeDocumentMoniker": "repo2\\output.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\output.h",
+              "RelativeToolTip": "repo2\\output.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-22T07:12:24.893Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "error.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\error.h",
+              "RelativeDocumentMoniker": "repo2\\error.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\error.h",
+              "RelativeToolTip": "repo2\\error.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-30T07:49:43.066Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "product_manager.h",
+              "DocumentMoniker": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.h",
+              "RelativeDocumentMoniker": "repo2\\product_manager.h",
+              "ToolTip": "C:\\Users\\j_morimoto\\Documents\\\u7814\u4FEE\u30E1\u30E2\\C\u8A00\u8A9E\\repo2\\repo2\\product_manager.h",
+              "RelativeToolTip": "repo2\\product_manager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-23T06:38:23.98Z",
+              "IsPinned": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

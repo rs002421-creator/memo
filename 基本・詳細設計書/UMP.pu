@@ -1,0 +1,46 @@
+@startuml flow
+left to right direction
+
+actor 利用者
+
+rectangle "蔵書管理システム" {
+
+    rectangle "利用者アプリケーション"{
+        usecase "蔵書検索(利用者)" as Search_u
+        usecase "貸出申請" as Borrow_apply
+        usecase "返却申請" as Return_apply
+        usecase "予約申請" as Reserve_apply
+    }
+
+    rectangle "スタッフアプリケーション"{
+        usecase "貸出処理" as Borrow_pros
+        usecase "返却処理" as Return_pros
+        usecase "利用者登録" as User_reg
+        usecase "利用者退会" as User_withdraw
+        usecase "蔵書検索(スタッフ)" as Search_s
+        usecase "蔵書詳細編集" as Book_edit
+    }
+
+
+
+
+}
+
+actor スタッフ
+
+利用者 --> Search_u
+利用者 --> Borrow_apply
+利用者 --> Return_apply
+
+Search_u --> Reserve_apply
+Borrow_apply --> Borrow_pros
+Return_apply --> Return_pros
+Book_edit <-- Search_s
+
+Return_pros <-- スタッフ
+Borrow_pros <-- スタッフ
+User_reg <-- スタッフ
+User_withdraw <-- スタッフ
+Search_s <-- スタッフ
+
+@enduml
